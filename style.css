@@ -1,0 +1,171 @@
+body{
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    align-items: stretch;
+}
+.image{
+    width:auto;
+    height: stretch;
+    max-height: 300px;
+}
+
+
+
+
+.section1{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding:0 300px 300px 300px;
+    background-color: #1F2937;
+   
+}
+.main{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 100px;
+
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding:20px 0px;
+    color: white;
+}
+.nav{
+    display: flex;
+    gap: 20px;
+}
+.logo{
+    width:100px;
+    height: auto;
+    max-width: 100%;
+    display: block;
+}
+.subsec11{
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+
+}
+.subsec11-left{
+    max-width: 500px;
+    align-self: stretch;
+    color: white;
+
+}
+    
+
+.image{
+      width: 700px;
+    height: stretch;
+    border-radius: 8px;
+    
+}
+
+.section2{
+    
+    text-align: center;
+   gap: 50px;
+   
+    padding: 50px 0 150px 0 ;
+
+
+}
+#services_title{
+    margin-bottom: 50px;
+}
+.services{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    flex: 1;
+}
+.cards{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 200px;
+    outline: 4px solid grey;
+    border-radius: 8px;
+
+}
+.square{
+    border-radius: 8px;
+}
+.section3{
+    display: flex;
+    padding: 200px 500px 150px 500px;
+    justify-content: center;
+    align-items: center;
+    background-color: #E5E7EB;
+}
+.review{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+}
+.customer{
+    text-align: end;
+    font-size: 20px;
+
+}
+
+.section4{
+    padding: 150px 300px 150px 300px;
+    display: flex;
+    justify-content: stretch;
+    align-items: center;
+}
+.subsec41{
+    background-color: rgb(19, 128, 165);
+    flex:1;
+    border-radius: 8px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+#signup{
+    width: 200px;
+    border-radius: 16px;
+    padding:10px;
+    background-color: rgb(19, 128, 165);
+    color: white;
+}
+.cto{
+    margin-bottom: 10px;
+}
+.benefits{
+    font-size: 20px;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+h1{
+    margin-top: 0;
+    font-size: 52px;
+}
+.about{
+    font-size: 30px;
+
+}
+
+#button1{
+    padding: 10px;
+    width: 200px;
+    border-radius: 16px;
+    background-color:blue;
+    color: white;
+}
+footer{
+    background-color: #1F2937;
+    padding: 50px;
+    text-align: center;
+    color: white;
+
+}
